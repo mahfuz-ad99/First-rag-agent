@@ -1,0 +1,11 @@
+llama-index-core
+llama-index-llms-google-genai
+llama-index-embeddings-google-genai
+llama-index-readers-file
+python-dotenv
+fastapi
+uvicorn
+requests
+streamlit
+docx2txt
+pypdf

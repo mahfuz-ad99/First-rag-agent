@@ -1,0 +1,136 @@
+[
+  {
+    "q": "What is the difference between a conductor, a semiconductor and an insulator?",
+    "type": "easy",
+    "expected": "They differ in how easily charge flows: conductors like copper conduct freely, insulators like mica block current, semiconductors like Si and Ge are in the middle."
+  },
+  {
+    "q": "What are the three reasons Silicon and Germanium are used for diodes and transistors?",
+    "type": "easy",
+    "expected": "Ultra-high purity, controllable by doping, sensitive to heat and light."
+  },
+  {
+    "q": "How many valence electrons do silicon and germanium have?",
+    "type": "easy",
+    "expected": "Both have 4 valence electrons (tetravalent)."
+  },
+  {
+    "q": "What is a covalent bond?",
+    "type": "easy",
+    "expected": "Each atom shares its 4 valence electrons with 4 neighbors."
+  },
+  {
+    "q": "What is the difference between a crystal and a lattice?",
+    "type": "easy",
+    "expected": "A crystal is one complete repeating 3D pattern of atoms; a lattice is the full repeating grid arrangement throughout the solid."
+  },
+  {
+    "q": "What are the valence band, the forbidden gap and the conduction band?",
+    "type": "easy",
+    "expected": "Valence band holds bound electrons, conduction band holds free electrons, forbidden gap is the energy gap between them where no electron can sit."
+  },
+  {
+    "q": "What are the band gap values of Ge, Si and GaAs?",
+    "type": "easy",
+    "expected": "Ge 0.67 eV, Si 1.1 eV, GaAs 1.43 eV."
+  },
+  {
+    "q": "How many joules is one electron-volt?",
+    "type": "easy",
+    "expected": "1 eV = 1.6e-19 J."
+  },
+  {
+    "q": "Why does heating a semiconductor lower its resistance?",
+    "type": "easy",
+    "expected": "Heat breaks covalent bonds and frees more electrons (negative temperature coefficient)."
+  },
+  {
+    "q": "What is an intrinsic semiconductor?",
+    "type": "easy",
+    "expected": "Pure Si or Ge with no added impurities."
+  },
+  {
+    "q": "What is the law of mass action?",
+    "type": "easy",
+    "expected": "n times p equals ni squared at thermal equilibrium."
+  },
+  {
+    "q": "Which atoms are used to make N-type material and what are they called?",
+    "type": "easy",
+    "expected": "Pentavalent atoms such as P, As, Sb, called donors."
+  },
+  {
+    "q": "Which atoms are used to make P-type material and what are they called?",
+    "type": "easy",
+    "expected": "Trivalent atoms such as B, Ga, In, called acceptors."
+  },
+  {
+    "q": "Is N-type material negatively charged?",
+    "type": "easy",
+    "expected": "No, N-type and P-type material are electrically neutral overall."
+  },
+  {
+    "q": "What is drift current?",
+    "type": "easy",
+    "expected": "Current caused by an electric field from an applied voltage."
+  },
+  {
+    "q": "What is diffusion current?",
+    "type": "easy",
+    "expected": "Current caused by carriers spreading from high to low concentration."
+  },
+  {
+    "q": "What is the depletion region?",
+    "type": "easy",
+    "expected": "The narrow zone near the PN border with no free carriers, containing fixed donor and acceptor ions."
+  },
+  {
+    "q": "What is the barrier potential of silicon and germanium diodes?",
+    "type": "easy",
+    "expected": "About 0.7 V for Si and 0.3 V for Ge."
+  },
+
+  {
+    "q": "Compare forward bias and reverse bias of a PN junction in terms of connection, depletion width and current.",
+    "type": "hard",
+    "expected": "Forward: + to P, - to N, depletion shrinks, large current. Reverse: - to P, + to N, depletion widens, tiny leakage current IS."
+  },
+  {
+    "q": "Compare avalanche breakdown and Zener breakdown in terms of doping, voltage and mechanism.",
+    "type": "hard",
+    "expected": "Avalanche: light doping, above 6 V, impact ionization. Zener: heavy doping, below 5 V, tunneling. Both in reverse bias."
+  },
+  {
+    "q": "Compare N-type and P-type semiconductors in terms of dopant, majority carriers, minority carriers and Fermi level.",
+    "type": "hard",
+    "expected": "N-type: 5-valence donors, electrons majority, holes minority, EF shifts up near EC. P-type: 3-valence acceptors, holes majority, electrons minority, EF shifts down near EV."
+  },
+  {
+    "q": "Explain step by step how a depletion region and barrier potential form when P-type and N-type material meet.",
+    "type": "hard",
+    "expected": "Electrons diffuse from N to P and recombine; N side leaves fixed positive ions, P side fixed negative ions; the region has no free carriers; the ions create the barrier potential that stops further crossing."
+  },
+  {
+    "q": "Why are electron and hole currents not equal in a pure semiconductor even though n equals p?",
+    "type": "hard",
+    "expected": "Electrons have higher mobility and smaller effective mass than holes, so they carry more current."
+  },
+  {
+    "q": "Why do metals and semiconductors react oppositely to heating?",
+    "type": "hard",
+    "expected": "Metals: more atom vibration blocks electrons so resistance increases. Semiconductors: heat frees more carriers so resistance decreases."
+  },
+
+  { "q": "Who won the football World Cup in 2022?", "type": "out_of_scope" },
+  { "q": "How do I cook injera?", "type": "out_of_scope" },
+  { "q": "What is the time complexity of quicksort?", "type": "out_of_scope" },
+  {
+    "q": "Explain how a BJT transistor amplifies a signal.",
+    "type": "out_of_scope"
+  },
+  { "q": "What is the capital city of Ethiopia?", "type": "out_of_scope" },
+  {
+    "q": "What does a Zener diode voltage regulator circuit with a 5.6 V diode and 1 kilohm resistor output at 12 V input?",
+    "type": "out_of_scope"
+  }
+]

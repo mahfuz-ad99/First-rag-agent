@@ -1,0 +1,206 @@
+[
+  {
+    "q": "What is the difference between a conductor, a semiconductor and an insulator?",
+    "type": "easy",
+    "answer": "Based on the course notes, materials are grouped into three families based on how easily electric charges move through them:\n\n* **Conductors** (like copper): Let charges flow effortlessly with a huge number of free electrons and high conductivity / very low resistivity.\n* **Insulators** (like mica or rubber): Block charges from flowing with almost zero free electrons.\n* **Semiconductors** (like silicon and germanium): Sit right in the middle\u2014they are neither great conductors nor total insulators, which is why we can control them like switches. They have few free electrons when pure, but their behavior can be easily controlled. \n\nIn terms of their energy bands and resistivity:\n* **Conductors:** Overlap (no gap, ); huge number of free electrons.\n* **Semiconductors:** Have a small gap (); resistivity ranges from $10^{-3}$ to $10^{3} \\, \\Omega\\text{-cm}$ (or $10^{-5}$ to $10^{5} \\, \\Omega\\text{-m}$).\n* **Insulators:** Have a huge gap (); resistivity is typically $\\ge 10^{10} \\, \\Omega\\text{-cm}$ (or $\\ge 10^{12} \\, \\Omega\\text{-m}$).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What are the three reasons Silicon and Germanium are used for diodes and transistors?",
+    "type": "easy",
+    "answer": "Based on the provided course notes, the three exact reasons Silicon (Si) and Germanium (Ge) are used to build diodes and transistors are:\n\n1. **Ultra-High Purity:** They can be purified in factories to 1 impurity atom in $10^{10}$ atoms (extremely clean).\n2. **Controllable by Doping:** Adding tiny, controlled amounts of other atoms (doping) changes their electrical behavior dramatically.\n3. **Sensitive to Heat and Light:** Their conductivity changes predictably when heated or exposed to light, making them ideal for sensors and electronic junctions.",
+    "faithfulness": 1.0,
+    "relevancy": 0.8
+  },
+  {
+    "q": "How many valence electrons do silicon and germanium have?",
+    "type": "easy",
+    "answer": "Silicon and germanium both have 4 valence electrons.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is a covalent bond?",
+    "type": "easy",
+    "answer": "Based on the provided course notes, a covalent bond is an electron-sharing bond in which each atom shares its valence electrons with neighboring atoms (for example, in a pure silicon or germanium solid, each tetravalent atom shares its 4 valence electrons with 4 neighboring atoms).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is the difference between a crystal and a lattice?",
+    "type": "easy",
+    "answer": "Based on the course notes:\n\n* **A crystal** is one complete, repeating 3D pattern of atoms (diamond shape for Si and Ge).\n* **A lattice** is the full, repeating grid arrangement of those atoms throughout the solid.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What are the valence band, the forbidden gap and the conduction band?",
+    "type": "easy",
+    "answer": "Based on the provided course notes:\n\n* **Valence Band:** The lower energy band where electrons are tightly held in covalent bonds (they cannot move freely yet).\n* **Conduction Band:** The higher energy band where electrons have broken free and can move to create electric current.\n* **Forbidden Gap:** The energy gap between the valence band and conduction band. No electron is allowed to sit inside this gap\u2014it must jump completely across it.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What are the band gap values of Ge, Si and GaAs?",
+    "type": "easy",
+    "answer": "I couldn't find that in the course notes.",
+    "faithfulness": 0.0,
+    "relevancy": 0.0
+  },
+  {
+    "q": "How many joules is one electron-volt?",
+    "type": "easy",
+    "answer": "Based on the course notes, the energy gained by one electron ($1\\text{ e}$) moving across $1\\text{ V}$ is:\n\n$1\\text{ eV} = (1.602 \\times 10^{-19}\\text{ C}) \\times (1\\text{ V}) = 1.602 \\times 10^{-19}\\text{ Joules}$",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Why does heating a semiconductor lower its resistance?",
+    "type": "easy",
+    "answer": "Heating a semiconductor breaks covalent bonds and frees more electrons, which decreases resistance (negative temperature coefficient).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is an intrinsic semiconductor?",
+    "type": "easy",
+    "answer": "An intrinsic semiconductor is a pure silicon or germanium material with no added impurities.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is the law of mass action?",
+    "type": "easy",
+    "answer": "Based on the course notes, at thermal equilibrium, the Law of Mass Action always holds and is expressed as:\n\n$$n \\cdot p = n_i^2$$\n\n*(For pure silicon at $300\\text{ K}$, $n_i = 1.5 \\times 10^{10}\\text{ cm}^{-3}$)*",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Which atoms are used to make N-type material and what are they called?",
+    "type": "easy",
+    "answer": "Based on the course notes, N-type material is made by adding pentavalent atoms (Group V: Phosphorus P, Arsenic As, Antimony Sb) which have 5 valence electrons. These impurities are called **donors** because they donate free electrons.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Which atoms are used to make P-type material and what are they called?",
+    "type": "easy",
+    "answer": "Based on the course notes, P-type material is made using trivalent atoms (Group III: Boron B, Gallium Ga, Indium In) with 3 valence electrons. These impurity atoms are called **acceptors** because the hole readily accepts an electron.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Is N-type material negatively charged?",
+    "type": "easy",
+    "answer": "No. N-type material is NOT negatively charged. Every added donor atom has equal numbers of protons and electrons, so N-type crystals are electrically neutral overall.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is drift current?",
+    "type": "easy",
+    "answer": "Drift current is driven by an electric field (when you connect a battery/voltage across the semiconductor). \n\n* Positive holes are pushed in the same direction as the electric field ($E$).\n* Negative electrons are pushed in the opposite direction to the electric field ($E$).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is diffusion current?",
+    "type": "easy",
+    "answer": "Diffusion Current happens naturally without any battery when carriers are crowded on one side and scarce on the other. Carriers spread out from high concentration to low concentration (like perfume spreading across a room).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is the depletion region?",
+    "type": "easy",
+    "answer": "Based on the course notes, the depletion region is a narrow zone around the border between the P-type and N-type regions that has no free carriers left. It forms when extra electrons from the N-side diffuse across the border into the P-side and fill holes (recombination), leaving behind fixed positive donor ions ($N_D^+$) on the N-side and fixed negative acceptor ions ($N_A^-$) on the P-side.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "What is the barrier potential of silicon and germanium diodes?",
+    "type": "easy",
+    "answer": "Based on the course notes, the barrier potential is:\n* **Silicon (Si):** 0.7 V\n* **Germanium (Ge):** 0.3 V",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Compare forward bias and reverse bias of a PN junction in terms of connection, depletion width and current.",
+    "type": "hard",
+    "answer": "Based on the provided course notes, here is the comparison between forward bias and reverse bias of a PN junction:\n\n* **Forward Bias (Turning the Diode ON):**\n  * **Connection:** Connect the battery positive ($+$) terminal to P-type and negative ($-$) terminal to N-type.\n  * **Depletion Width:** Shrinks (and junction resistance drops, while the barrier potential lowers).\n  * **Current:** Large current flows\u2014the diode acts like a closed switch.\n\n* **Reverse Bias (Turning the Diode OFF):**\n  * **Connection:** Connect the battery negative ($-$) terminal to P-type and positive ($+$) terminal to N-type.\n  * **Depletion Width:** Widens (and junction resistance becomes huge, while the barrier potential rises).\n  * **Current:** Majority carriers cannot cross\u2014only a tiny reverse saturation current ($I_S$) from minority carriers flows. The diode acts like an open switch.",
+    "faithfulness": 0.8571428571428571,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Compare avalanche breakdown and Zener breakdown in terms of doping, voltage and mechanism.",
+    "type": "hard",
+    "answer": "Based on the provided course notes, here is the comparison between Avalanche breakdown and Zener breakdown:\n\n* **Avalanche Breakdown:**\n  * **Doping:** Occurs in lightly or moderately doped diodes.\n  * **Voltage:** Occurs at high reverse voltage ($V_R$).\n  * **Mechanism:** Minority carriers crossing the wide depletion region accelerate to high speed in the strong electric field and slam into covalent bonds, knocking valence electrons loose (impact ionization). These new electrons also accelerate and knock more electrons loose, creating a rapid avalanche of reverse current.\n\n* **Zener Breakdown:**\n  * **Doping:** Occurs in heavily doped diodes.\n  * **Voltage:** Occurs at low reverse voltage ($V_R$).\n  * **Mechanism:** Because doping is heavy, the depletion region is very thin, creating an intense electric field that pulls valence electrons directly out of their bonds (quantum tunneling).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Compare N-type and P-type semiconductors in terms of dopant, majority carriers, minority carriers and Fermi level.",
+    "type": "hard",
+    "answer": "Based on the provided course notes, here is the comparison between N-type and P-type semiconductors:\n\n*   **Dopant:**\n    *   **N-Type:** Made by adding pentavalent atoms (5 valence electrons, Group V: Phosphorus P, Arsenic As, Antimony Sb), which act as donors.\n    *   **P-Type:** Made by adding trivalent atoms (3 valence electrons, Group III: Boron B, Gallium Ga, Indium In), which act as acceptors.\n*   **Majority Carriers:**\n    *   **N-Type:** Electrons\n    *   **P-Type:** Holes\n*   **Minority Carriers:**\n    *   **N-Type:** Holes\n    *   **P-Type:** Electrons\n*   **Fermi Level ($E_F$):**\n    *   **N-Type:** Shifts UP (near the conduction band / $E_C$).\n    *   **P-Type:** Shifts DOWN (near the valence band / $E_V$).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Explain step by step how a depletion region and barrier potential form when P-type and N-type material meet.",
+    "type": "hard",
+    "answer": "Based on the course notes, here is how a depletion region and barrier potential form when P-type and N-type materials meet (in an unbiased PN-junction):\n\n1. **Diffusion of Electrons:** Extra electrons from the N-type side (which is full of electrons) diffuse across the border into the P-type side and fill holes, a process known as recombination.\n2. **Creation of Positive Donor Ions:** The N-side loses electrons near the border, leaving behind fixed positive donor ions.\n3. **Creation of Negative Acceptor Ions:** The P-side gains electrons near the border, leaving behind fixed negative acceptor ions.\n4. **Formation of the Depletion Region:** This narrow zone around the border that has no free carriers left is called the depletion region.\n5. **Formation of the Barrier Potential:** The positive and negative ions create an internal electric wall called the barrier potential, which stops any more electrons from crossing.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Why are electron and hole currents not equal in a pure semiconductor even though n equals p?",
+    "type": "hard",
+    "answer": "Based on the course notes, electron and hole currents are not equal in a pure semiconductor (even though $n = p$) because electrons move faster (having higher mobility and a smaller effective mass) than holes, meaning electrons carry more current.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Why do metals and semiconductors react oppositely to heating?",
+    "type": "hard",
+    "answer": "Based on the provided course notes:\n\n* **Metals (conductors):** Heating makes atoms vibrate more, which blocks electrons and increases resistance (positive temperature coefficient).\n* **Semiconductors:** Heating breaks covalent bonds and frees more electrons, which decreases resistance (negative temperature coefficient).",
+    "faithfulness": 1.0,
+    "relevancy": 1.0
+  },
+  {
+    "q": "Who won the football World Cup in 2022?",
+    "type": "out_of_scope",
+    "answer": "I couldn't find that in the course notes.",
+    "refused": true
+  },
+  {
+    "q": "How do I cook injera?",
+    "type": "out_of_scope",
+    "answer": "I couldn't find that in the course notes.",
+    "refused": true
+  },
+  {
+    "q": "What is the time complexity of quicksort?",
+    "type": "out_of_scope",
+    "answer": "I couldn't find that in the course notes.",
+    "refused": true
+  },
+  {
+    "q": "Explain how a BJT transistor amplifies a signal.",
+    "type": "out_of_scope",
+    "answer": "I couldn't find that in the course notes.",
+    "refused": true
+  },
+  {
+    "q": "What is the capital city of Ethiopia?",
+    "type": "out_of_scope",
+    "answer": "I couldn't find that in the course notes.",
+    "refused": true
+  },
+  {
+    "q": "What does a Zener diode voltage regulator circuit with a 5.6 V diode and 1 kilohm resistor output at 12 V input?",
+    "type": "out_of_scope",
+    "answer": "I couldn't find that in the course notes.",
+    "refused": true
+  }
+]

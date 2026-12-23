@@ -1,0 +1,6 @@
+.env
+.venv/
+outputs/
+__pycache__/
+.deepeval/
+.streamlit/secrets.toml
